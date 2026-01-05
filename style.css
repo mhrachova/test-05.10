@@ -1,0 +1,57 @@
+body {
+    background:#1e1e1e;
+    color:#f0f0f0;
+    font-family:Arial, sans-serif;
+    text-align:center;
+}
+
+h1 {
+    color:yellow;
+    cursor:pointer;
+}
+
+a.odkaz {
+    color:red;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+.skryty {
+    display:none;
+}
+
+form {
+    width:800px;
+    margin:30px auto;
+    background:#2a2a2a;
+    padding:20px;
+    border:3px solid red;
+}
+
+label {
+    display:block;
+    margin-top:15px;
+    text-align:left;
+}
+
+input, select, output {
+    width:100%;
+    padding:8px;
+}
+
+.tlacitka {
+    margin-top:20px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    background:yellow;
+    border:2px solid red;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.chyba {
+    color:red;
+    font-weight:bold;
+}
